@@ -1,10 +1,9 @@
-import ChuvaDeDinheiro from './ChuvaDeDinheiro'
+import ChuvaDeDinheiro from "./ChuvaDeDinheiro";
 
 export default function Home() {
   return (
     <main className="container">
       <ChuvaDeDinheiro />
-      <script src="https://example.com/analytics.js"></script>
 
       <section className="aviso">
         <span className="selo">🚧 EM CONSTRUÇÃO 🚧</span>

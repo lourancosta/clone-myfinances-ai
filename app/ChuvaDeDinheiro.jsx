@@ -78,7 +78,9 @@ export default function ChuvaDeDinheiro() {
     const pilha = refPilha.current;
     const pctx = pilha.getContext("2d");
     const sprites = criarSprites();
-    const reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduzirMovimento = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
 
     let W, H, dpr, alturas, caindo, acumulado, frame;
 
@@ -111,7 +113,8 @@ export default function ChuvaDeDinheiro() {
     }
 
     function criarItem() {
-      const sprite = sprites[Math.random() < 0.7 ? Math.floor(Math.random() * 3) : 3];
+      const sprite =
+        sprites[Math.random() < 0.7 ? Math.floor(Math.random() * 3) : 3];
       const escala = 0.8 + Math.random() * 0.5;
       const w = sprite.width * escala;
       const h = sprite.height * escala;
@@ -145,7 +148,10 @@ export default function ChuvaDeDinheiro() {
       const espessura = it.h * 0.55;
       const topo = H - it.y + espessura;
       const a = Math.max(0, Math.floor((it.x - it.w / 2) / COLUNA));
-      const b = Math.min(alturas.length - 1, Math.floor((it.x + it.w / 2) / COLUNA));
+      const b = Math.min(
+        alturas.length - 1,
+        Math.floor((it.x + it.w / 2) / COLUNA),
+      );
       for (let i = a; i <= b; i++) if (alturas[i] < topo) alturas[i] = topo;
     }
 
@@ -188,7 +194,11 @@ export default function ChuvaDeDinheiro() {
           const esq = superficie(it.x - meia - it.w, it.x - meia);
           const dir = superficie(it.x + meia, it.x + meia + it.w);
           const limiar = it.h * 0.8;
-          if (Math.min(esq, dir) < s - limiar && it.x > meia && it.x < W - meia) {
+          if (
+            Math.min(esq, dir) < s - limiar &&
+            it.x > meia &&
+            it.x < W - meia
+          ) {
             it.vx = esq < dir ? -2.5 : 2.5;
             it.y = H - s - it.h / 2;
             it.vy = 0;

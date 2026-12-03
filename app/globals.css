@@ -48,7 +48,11 @@ body {
   font-weight: 800;
   letter-spacing: 0.08em;
   color: #212121;
-  background: repeating-linear-gradient(-45deg, #ffca28 0 14px, #ffb300 14px 28px);
+  background: repeating-linear-gradient(
+    -45deg,
+    #ffca28 0 14px,
+    #ffb300 14px 28px
+  );
   border-radius: 8px;
 }
 

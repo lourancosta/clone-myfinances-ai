@@ -9,8 +9,8 @@ export default function Home() {
         <span className="selo">🚧 EM CONSTRUÇÃO 🚧</span>
         <h1>myFinances</h1>
         <p>
-          Estamos neste exato momento reconstruindo o myFinances, um lugar onde você poderá gerenciar de forma
-          inteligente o seu dinheiro.
+          Estamos neste exato momento reconstruindo o myFinances, um lugar onde
+          você poderá gerenciar de forma inteligente o seu dinheiro.
         </p>
       </section>
     </main>
